@@ -96,7 +96,7 @@ click==8.3.0
     #   typer
 click-help-colors==0.9.4
     # via molecule
-cryptography==46.0.1
+cryptography==46.0.5
     # via
     #   ansible-core
     #   ansible-lint
