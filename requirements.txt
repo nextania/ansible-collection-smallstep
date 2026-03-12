@@ -69,7 +69,7 @@ autopep8==2.3.2
     # via -r requirements.in
 babel==2.17.0
     # via sphinx
-black==25.9.0
+black==26.3.1
     # via ansible-lint
 bracex==2.6
     # via wcmatch
@@ -193,7 +193,7 @@ packaging==25.0
     #   molecule
     #   pytest
     #   sphinx
-pathspec==0.12.1
+pathspec==1.0.4
     # via
     #   ansible-lint
     #   black
@@ -243,7 +243,7 @@ pyproject-hooks==1.2.0
     #   pip-tools
 pytest==8.4.2
     # via -r requirements.in
-pytokens==0.1.10
+pytokens==0.4.1
     # via black
 pyyaml==6.0.2
     # via
